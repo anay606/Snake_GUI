@@ -1,3 +1,56 @@
-🐍 Java Swing Snake GameThis is a classic Snake Game implemented in Java using the Swing framework.✨ FeaturesClassic Gameplay: Control the snake to eat food and grow longer.Collision Detection: Game ends upon hitting the walls or colliding with the snake's own body.Scoring System: Tracks the amount of food eaten.Simple GUI: Built with JFrame and JPanel for a straightforward gaming experience.🚀 Getting StartedPrerequisitesYou need to have the Java Development Kit (JDK) installed on your system to compile and run the application.Running the GameSave the Code: Save the provided Java code in a file named SnakeGame.java.Compile: Open your terminal or command prompt, navigate to the directory where you saved the file, and compile the code:Bashjavac SnakeGame.java
-Run: Execute the compiled class file:Bashjava SnakeGame
-A new window will open with the Snake Game.🕹️ How to PlayThe game starts automatically when the window opens.Use the Arrow Keys (Up, Down, Left, Right) to change the direction of the snake's head.The objective is to guide the red snake head to the green food square.Each time the snake eats food, it grows longer, and your score increases.The game ends if the snake's head collides with the blue borders or any part of its black body.⚙️ Game ParametersThe core settings for the game are defined by constants in the SnakeGame class:WIDTH and HEIGHT: Defines the window size (600x400 pixels).UNIT_SIZE: Defines the size of one game unit/tile (10 pixels).DELAY: Controls the game speed (50 milliseconds). A smaller delay means a faster snake.📋 Code Structure HighlightsThe game logic is contained within the SnakeGame class, which extends JPanel and implements ActionListener and KeyListener.MethodDescriptionstartGame()Initializes game state, food position, and starts the Timer.paintComponent(Graphics g)Called automatically; handles calling draw(g) to render game elements.draw(Graphics g)Renders the food, the snake (head and body), and the score.newFood()Generates a new random location for the food square.move()Updates the position of the snake's body parts based on the current direction.checkFood()Checks for collisions with the food, increases score/size, and generates new food.checkCollisions()Checks for collisions with walls or the snake's body.gameOver(Graphics g)Draws the final score and the "Game Over" message.actionPerformed(ActionEvent e)The main game loop, called by the Timer. Handles movement, checks, and redrawing.keyPressed(KeyEvent e)Captures keyboard input to change the snake's direction, preventing immediate reverse movement.main(String[] args)Sets up the main JFrame window and runs the game.
+🐍 Java Swing Snake Game
+Classic Game: A traditional Snake Game implemented in Java Swing.
+
+Source File: The game logic is contained in SnakeGame.java.
+
+✨ Key Features
+Core Gameplay: Control the snake to consume food and increase in length.
+
+Collision Detection: Ends the game if the snake hits the boundaries or its own body.
+
+Scoring: Tracks the number of food items eaten.
+
+GUI: Built using standard Java AWT/Swing components (JFrame, JPanel, Timer).
+
+🚀 Getting Started
+Prerequisite: Ensure the Java Development Kit (JDK) is installed.
+
+Compilation: Compile the source file using:
+
+Bash
+
+javac SnakeGame.java
+Execution: Run the compiled class file:
+
+Bash
+
+java SnakeGame
+🕹️ How to Play
+Controls: Use the Arrow Keys (Up, Down, Left, Right) to steer the snake's head.
+
+Objective: Direct the red snake head to the green food square.
+
+Growth: Eating food increases the snake's length and your score.
+
+Game Over: The game stops if the snake collides with the blue borders or any part of its black body.
+
+⚙️ Core Parameters
+WIDTH and HEIGHT: Defines the game window size (600x400 pixels).
+
+UNIT_SIZE: Defines the size of each tile (10 pixels).
+
+DELAY: Controls the snake's speed (50 milliseconds). Lower value = faster speed.
+
+💻 Code Structure
+SnakeGame class extends JPanel and implements ActionListener (for game loop) and KeyListener (for controls).
+
+startGame(): Initializes the game and starts the Timer.
+
+move(): Updates the snake's position for each game tick.
+
+checkCollisions(): Determines if the snake has hit a wall or itself.
+
+keyPressed(): Handles user input via arrow keys to set the snake's direction.
+
+🤝 Contributing
+Feel free to fork the project and submit pull requests for bug fixes or enhancements.
